@@ -1,0 +1,41 @@
+[33mcommit 3592ffd134b9bfd584790b113b08946ea189822f[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: halomonger <192349072349123123c@gmail.com>
+Date:   Fri May 15 12:05:36 2026 -0500
+
+    added player ability to shoot, added cooldown to shot itself
+
+[33mcommit 5bfd4f436f5cb70443f8ae96d1389aac6e8b7460[m
+Author: halomonger <192349072349123123c@gmail.com>
+Date:   Wed May 13 11:59:57 2026 -0500
+
+    added groupings for drawables and updatables
+
+[33mcommit 5b546da8094f23ee25c943016ac52ad03a801eeb[m[33m ([m[1;31morigin/main[m[33m)[m
+Author: halomonger <192349072349123123c@gmail.com>
+Date:   Wed May 13 11:35:07 2026 -0500
+
+    took too long from last update, added player triangle and ability for it to move left right up and down
+
+[33mcommit 72db7bb3c735d3c151c6f2692d50c0980c6c54ab[m
+Author: halomonger <192349072349123123c@gmail.com>
+Date:   Sun May 10 13:16:03 2026 -0500
+
+    added delta time and clock to main.py calc
+
+[33mcommit ed028f84d72f97112778999b3c71ccefa7fbee48[m
+Author: halomonger <192349072349123123c@gmail.com>
+Date:   Sun May 10 13:02:07 2026 -0500
+
+    made screen open to a black box, made the x button to exit window work
+
+[33mcommit 8899e2ed3ec1978e12146401715733db0446362b[m
+Author: halomonger <192349072349123123c@gmail.com>
+Date:   Sun May 10 12:47:25 2026 -0500
+
+    added multiple files including main.py, a logger, constants and gitignore
+
+[33mcommit 4e2f6908b6107cb9af0b69a8c5bd2a9122256fde[m
+Author: halomonger <192349072349123123c@gmail.com>
+Date:   Fri May 8 01:29:36 2026 -0500
+
+    just a plain ole readme
